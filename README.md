@@ -1,12 +1,9 @@
 hey, i'm anshu
 
-product first builder.
+product engineer building developer tools and AI apps end to end
 
-i build and ship fast. i care about finishing things, not just starting them.
+currently working on **Hotfix**, an AI on-call engineer
 
-recent work: Agent Snow, a terminal-native AI coding agent.
-
-i care about useful systems, not ideas.
-i learn whatever the problem demands and move quickly.
+recent work: **[Agent Snow](https://github.com/101xAnshu/<repo-slug>)**, a terminal-native AI coding agent
 
 reach me: [101xanshu@gmail.com](mailto:101xanshu@gmail.com) or [@101xanshu](https://x.com/101xanshu)
