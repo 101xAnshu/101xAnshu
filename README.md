@@ -2,7 +2,7 @@ hey, i'm anshu
 
 product engineer building developer tools and AI apps end to end
 
-currently working on **[Hotfix](https://github.com/101xAnshu/hotfix)**, an AI on-call engineer
+currently working on **[Hotfix](https://usehotfix.com)**, an AI on-call engineer
 
 recent work: **[Agent Snow](https://github.com/101xAnshu/agent-snow)**, a terminal-native AI coding agent
 
